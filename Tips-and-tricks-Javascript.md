@@ -22,3 +22,20 @@ The == (or !=) operator performs an automatic type conversion if needed. The ===
  '' == false   // is true but true == "a" is false
  '' ===   false // is false 
 ````
+
+### 3 – undefined, null, 0, false, NaN, '' (empty string) are all falsy.
+
+To check for any falsy always use `!!` which will always return false for any of the above type.
+
+````
+if(!!undefined) { // evaluates to false
+  //do something
+}
+````
+
+### 4 Be careful when using typeof, instanceof and constructor.
+
+`typeof` : a JavaScript unary operator used to  return a string that represents the primitive type of a variable,  don’t forget that typeof null will return “object”, and for the majority of object types (Array, Date, and others) will return also “object”.    
+`constructor` : is a property of the internal prototype property, which could be overridden by code.   
+`instanceof` : is another JavaScript operator that check in all the prototypes chain the constructor it returns true if it’s found and false if not.   
+
