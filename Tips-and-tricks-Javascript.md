@@ -73,14 +73,15 @@ for(; i < 10; i++ )
 
 ### 7 Keep in mind that primitive operations can be faster than function calls. Use VanillaJS.
 
-````
 For example, instead of using…
-
+````
 var min = Math.min(a,b); 
 A.push(v);
+````
 
 …use…
 
+````
 var min = a < b ? a : b; 
 A[A.length] = v;
 ````
