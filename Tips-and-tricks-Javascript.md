@@ -101,3 +101,64 @@ Why does this happen? 0.1 +0.2 is equal to 0.30000000000000004.
 
 What you need to know is that all JavaScript numbers are floating points represented internally in 64 bit binary according to the IEEE 754 standard.   
 You can use toFixed() and toPrecision() to resolve this problem.
+
+### 10 -  Check the properties of an object when using a for-in loop
+
+This code snippet could be useful in order to avoid iterating through the properties from the object’s prototype.
+
+````
+for (var name in object) {  
+    if (object.hasOwnProperty(name)) { 
+        // do something with name                    
+    }  
+}
+````
+
+### 11 – Comma operator
+
+````
+var a = 0; 
+var b = ( a++, 99 ); 
+console.log(a);  // a will be equal to 1 
+console.log(b);  // b is equal to 99
+```` 
+
+### 12 – Cache variables that need calculation or querying
+
+In the case of a jQuery selector, we could cache the DOM element.
+
+````
+var navright = document.querySelector('#right'); 
+var navleft = document.querySelector('#left'); 
+var navup = document.querySelector('#up'); 
+var navdown = document.querySelector('#down');
+````
+
+### 13 – Don’t use delete to remove an item from array
+
+Use splice instead of using delete to delete an item from an array. Using delete replaces the item with undefined instead of the removing it from the array.
+
+Instead of…
+
+````
+var items = [12, 548 ,'a' , 2 , 5478 , 'foo' , 8852, , 'Doe' ,2154 , 119 ]; 
+items.length; // return 11 
+delete items[3]; // return true 
+items.length; // return 11 
+/* items will be equal to [12, 548, "a", undefined × 1, 5478, "foo", 8852, undefined × 1, "Doe", 2154,       119]   *
+````
+
+### 14 – Empty an array
+
+````
+var myArray = [12 , 222 , 1000 ];  
+myArray.length = 0; // myArray will be equal to [].
+````
+
+### 15 – Verify that a given argument is a number
+
+````
+function isNumber(n){
+    return !isNaN(parseFloat(n)) && isFinite(n);
+}
+````
