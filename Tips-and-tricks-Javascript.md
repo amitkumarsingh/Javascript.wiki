@@ -33,7 +33,7 @@ if(!!undefined) { // evaluates to false
 }
 ````
 
-### 4 Be careful when using `typeof`, `instanceof` and `constructor`.
+### 4 - Be careful when using `typeof`, `instanceof` and `constructor`.
 
 `typeof` : a JavaScript unary operator used to  return a string that represents the primitive type of a variable,  don’t forget that typeof null will return “object”, and for the majority of object types (Array, Date, and others) will return also “object”.    
 `constructor` : is a property of the internal prototype property, which could be overridden by code.   
@@ -60,7 +60,7 @@ This is often called a Self-Invoked Anonymous Function or Immediately Invoked Fu
 })(10,20)
 ````
 
-### 6 Avoid declaring variables in conditional loops
+### 6 - Avoid declaring variables in conditional loops
 
 ````
 \\ bad
@@ -71,7 +71,7 @@ var i = 0;
 for(; i < 10; i++ )
 ````
 
-### 7 Keep in mind that primitive operations can be faster than function calls. Use VanillaJS.
+### 7 - Keep in mind that primitive operations can be faster than function calls. Use VanillaJS.
 
 For example, instead of using…
 ````
@@ -85,3 +85,7 @@ A.push(v);
 var min = a < b ? a : b; 
 A[A.length] = v;
 ````
+
+#### 8 – Use a switch/case statement instead of a series of if/else
+
+Using switch/case is faster when there are more than 2 cases, and it is more elegant (better organized code). Avoid using it when you have more than 10 cases.
