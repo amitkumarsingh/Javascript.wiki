@@ -45,3 +45,42 @@ typeof arr;   // return "object"
 arr  instanceof Array // true
 arr.constructor();  //[]
 ````
+
+### 5 – Create a Self-calling Function
+
+This is often called a Self-Invoked Anonymous Function or Immediately Invoked Function Expression (IIFE). It is a function that executes automatically when you create it, and has the following form:
+
+````
+(function(){
+    // some private code that will be executed automatically
+})();  
+(function(a,b){
+    var result = a+b;
+    return result;
+})(10,20)
+````
+
+### 6 Avoid declaring variables in conditional loops
+
+````
+\\ bad
+for(var i = 0; i < 10; i++ )
+
+\\good
+var i = 0;
+for(; i < 10; i++ )
+````
+
+### 7 Keep in mind that primitive operations can be faster than function calls. Use VanillaJS.
+
+````
+For example, instead of using…
+
+var min = Math.min(a,b); 
+A.push(v);
+
+…use…
+
+var min = a < b ? a : b; 
+A[A.length] = v;
+````
