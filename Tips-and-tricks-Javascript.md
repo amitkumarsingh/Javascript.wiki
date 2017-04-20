@@ -8,7 +8,7 @@ Assignment to an undeclared variable automatically results in a global variable 
 
 firstName = 'Amit'; //declares firstName as global variable
 ````
-### 2 – use === instead of ==
+### 2 – use `===` instead of `==`
 
 The == (or !=) operator performs an automatic type conversion if needed. The === (or !==) operator will not perform any conversion. It compares the value and the type, which could be considered faster than ==.
 
@@ -23,7 +23,7 @@ The == (or !=) operator performs an automatic type conversion if needed. The ===
  '' ===   false // is false 
 ````
 
-### 3 – undefined, null, 0, false, NaN, '' (empty string) are all falsy.
+### 3 – `undefined`, `null`, `0`, `false`, `NaN`, `''` (empty string) are all falsy.
 
 To check for any falsy always use `!!` which will always return false for any of the above type.
 
@@ -33,7 +33,7 @@ if(!!undefined) { // evaluates to false
 }
 ````
 
-### 4 Be careful when using typeof, instanceof and constructor.
+### 4 Be careful when using `typeof`, `instanceof` and `constructor`.
 
 `typeof` : a JavaScript unary operator used to  return a string that represents the primitive type of a variable,  don’t forget that typeof null will return “object”, and for the majority of object types (Array, Date, and others) will return also “object”.    
 `constructor` : is a property of the internal prototype property, which could be overridden by code.   
