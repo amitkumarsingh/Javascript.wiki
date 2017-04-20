@@ -86,6 +86,18 @@ var min = a < b ? a : b;
 A[A.length] = v;
 ````
 
-#### 8 – Use a switch/case statement instead of a series of if/else
+### 8 – Use a switch/case statement instead of a series of if/else
 
 Using switch/case is faster when there are more than 2 cases, and it is more elegant (better organized code). Avoid using it when you have more than 10 cases.
+
+### 9 – Floating point problems
+
+````
+0.1 + 0.2 === 0.3 // is false 
+9007199254740992 + 1 // is equal to 9007199254740992  
+9007199254740992 + 2 // is equal to 9007199254740994
+Why does this happen? 0.1 +0.2 is equal to 0.30000000000000004. 
+````
+
+What you need to know is that all JavaScript numbers are floating points represented internally in 64 bit binary according to the IEEE 754 standard.   
+You can use toFixed() and toPrecision() to resolve this problem.
