@@ -39,3 +39,9 @@ if(!!undefined) { // evaluates to false
 `constructor` : is a property of the internal prototype property, which could be overridden by code.   
 `instanceof` : is another JavaScript operator that check in all the prototypes chain the constructor it returns true if it’s found and false if not.   
 
+````
+var arr = ["a", "b", "c"];
+typeof arr;   // return "object" 
+arr  instanceof Array // true
+arr.constructor();  //[]
+````
